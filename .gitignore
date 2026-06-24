@@ -1,0 +1,10 @@
+config/tenant.json
+config/*.local.json
+output/*
+!output/.gitkeep
+*.csv
+*.log
+*tenant*export*
+.vscode/
+.DS_Store
+Thumbs.db

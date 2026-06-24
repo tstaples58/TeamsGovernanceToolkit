@@ -1,0 +1,26 @@
+{
+  "tenantId": "<TENANT_ID>",
+  "organizationName": "Contoso",
+  "reportOutputPath": "output",
+  "inactiveDays": 90,
+  "excessiveOwnerThreshold": 10,
+  "workloads": [
+    "TeamsInventory",
+    "OwnersMembers",
+    "MissingOwners",
+    "GuestEnabledTeams",
+    "InactiveTeams",
+    "TeamsPolicies",
+    "ExternalAccess",
+    "GovernanceSummary"
+  ],
+  "graphScopes": [
+    "Group.Read.All",
+    "Directory.Read.All",
+    "Team.ReadBasic.All",
+    "TeamMember.Read.All",
+    "Channel.ReadBasic.All",
+    "User.Read.All",
+    "AuditLog.Read.All"
+  ]
+}
